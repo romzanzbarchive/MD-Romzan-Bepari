@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MD ROMJAN BEPARI | মোহাম্মাদ রমজান বেপারী</title>
+  <meta name="description" content="আমার পরিচয়, আমার ডিজিটাল ঠিকানা। মোহাম্মাদ রমজান বেপারীর ডিজিটাল পরিচয় ওয়েবসাইট।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+<header class="topbar">
+  <strong class="brand" data-bind="name"></strong>
+  <div class="tools">
+    <span id="clock" class="chip"></span>
+    <button id="langBtn" class="btn small" type="button">EN</button>
+    <button id="themeBtn" class="btn small" type="button">🌙</button>
+  </div>
+</header>
+
+<nav class="sidebar" aria-label="মূল মেনু">
+  <a href="#home">হোম</a>
+  <a href="#about">আমার পরিচয়</a>
+  <a href="#identity">ডিজিটাল আইডেন্টিটি</a>
+  <a href="#social">সোশ্যাল মিডিয়া</a>
+  <a href="#contact">যোগাযোগ</a>
+</nav>
+
+<main>
+  <section id="home" class="card hero">
+    <img id="photo" class="avatar" alt="প্রোফাইল ছবি">
+    <h1 data-bind="nameBn"></h1>
+    <p class="designation" data-bind="designation"></p>
+    <p data-bind="intro"></p>
+    <p class="chip">📍 <span data-bind="location"></span></p>
+    <div class="btn-row">
+      <a class="btn" href="#about">প্রোফাইল বিস্তারিত</a>
+      <a class="btn" href="#identity">ডিজিটাল আইডেন্টিটি</a>
+      <a class="btn" href="#social">সোশ্যাল মিডিয়া</a>
+      <a class="btn" href="#contact">যোগাযোগ</a>
+    </div>
+  </section>
+
+  <section id="about" class="card">
+    <h2>আমার পরিচয়</h2>
+    <h3>ব্যক্তিগত তথ্য</h3>
+    <ul id="personal"></ul>
+    <h3>দক্ষতা ও অভিজ্ঞতা</h3>
+    <ul id="skills"></ul>
+    <h3>আমার লক্ষ্য</h3>
+    <p data-bind="about.goal"></p>
+    <h3>ভবিষ্যৎ পরিকল্পনা</h3>
+    <p data-bind="about.future"></p>
+    <h3>ব্যক্তিগত বক্তব্য</h3>
+    <p data-bind="about.statement"></p>
+    <blockquote data-bind="about.quote"></blockquote>
+  </section>
+
+  <section id="identity" class="card">
+    <h2>ডিজিটাল আইডেন্টিটি সেন্টার</h2>
+    <div class="grid">
+      <div class="tool">
+        <h3>ডিজিটাল ভিজিটিং কার্ড</h3>
+        <button class="btn" id="cardBtn" type="button">PNG ডাউনলোড</button>
+      </div>
+      <div class="tool">
+        <h3>ডিজিটাল সিগনেচার</h3>
+        <input id="sigInput" type="text" placeholder="আপনার নাম লিখুন" value="">
+        <canvas id="sigCanvas" width="600" height="180"></canvas>
+        <button class="btn" id="sigBtn" type="button">PNG ডাউনলোড</button>
+      </div>
+      <div class="tool">
+        <h3>প্রোফাইল লিংক</h3>
+        <button class="btn" id="copyProfile" type="button">প্রোফাইল লিংক কপি</button>
+      </div>
+    </div>
+    <p class="note">QR কোড ও PDF প্রোফাইল পরের ভার্সনে যুক্ত হবে।</p>
+  </section>
+
+  <section id="social" class="card">
+    <h2>সোশ্যাল মিডিয়া হাব</h2>
+    <div class="grid" id="socialGrid"></div>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>যোগাযোগ</h2>
+    <div class="btn-row">
+      <a class="btn" id="waBtn" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" id="msBtn" target="_blank" rel="noopener">Messenger</a>
+      <a class="btn" id="mailBtn">Email</a>
+      <button class="btn" id="copyPhone" type="button">ফোন নম্বর কপি</button>
+      <button class="btn" id="copyEmail" type="button">ইমেইল কপি</button>
+      <button class="btn" id="shareBtn" type="button">ওয়েবসাইট শেয়ার</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p data-bind="nameBn"></p>
+  <p data-bind="tagline"></p>
+  <p>© <span id="year"></span> <span data-bind="name"></span>। সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

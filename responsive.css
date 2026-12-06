@@ -1,0 +1,9 @@
+@media (max-width: 760px) {
+  .sidebar {
+    top: auto; bottom: 0; left: 0; right: 0; width: 100%; flex-direction: row;
+    justify-content: space-around; padding: 8px; border-right: none; border-top: 1px solid var(--border);
+  }
+  .sidebar a { font-size: 13px; padding: 6px; }
+  main, footer { margin-left: 0; padding: 16px; padding-bottom: 80px; }
+  .topbar strong { font-size: 14px; }
+}
